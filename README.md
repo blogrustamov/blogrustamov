@@ -6,44 +6,37 @@
 
 <br />
 
-### Assalomu alaykum! Men **Rustamov Ilxom**
+### O‘zim haqimda
 
-**macOS**, **Windows** va **Web** uchun qulay, yengil va zamonaviy dasturlar yarataman.
+Assalomu alaykum! Men **Rustamov Ilxom**, O‘zbekistondan **Full-Stack Web Developer** va **AI / raqamli mahsulotlar** yaratuvchisiman.
 
----
-
-### Asosiy loyiha: [YangiLotin](https://github.com/blogrustamov/YangiLotin)
-
-Eski o‘zbek lotinida yozavering, harflar real vaqtda yangi lotinga aylanadi: `o' → ö`, `g' → ğ`, `sh → ş`, `ch → ç`.
-
-<p>
-  <a href="https://github.com/blogrustamov/YangiLotin">
-    <img src="https://img.shields.io/badge/Loyihani%20ko%E2%80%98rish-YangiLotin-FF3B30?style=for-the-badge" alt="YangiLotin" />
-  </a>
-  <a href="https://github.com/blogrustamov/YangiLotin/releases/latest/download/YangiLotin-Setup.exe">
-    <img src="https://img.shields.io/badge/Windows-Yuklab%20olish-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
-  </a>
-  <a href="https://github.com/blogrustamov/YangiLotin/releases/latest/download/YangiLotin-macOS.dmg">
-    <img src="https://img.shields.io/badge/macOS-Yuklab%20olish-1C1C1E?style=for-the-badge&logo=apple&logoColor=white" alt="macOS" />
-  </a>
-</p>
-
-<div align="center">
-  <a href="https://github.com/blogrustamov/YangiLotin">
-    <img src="https://raw.githubusercontent.com/blogrustamov/YangiLotin/main/docs/preview.png" alt="YangiLotin preview" width="100%" />
-  </a>
-</div>
+- **Frontend va UI**: tezkor, zamonaviy va foydalanuvchiga qulay web interfeyslar yaratish
+- **Backend va API**: barqaror server arxitekturasi, ma’lumotlar bazalari va integratsiyalar
+- **AI va raqamli mahsulotlar**: sun’iy intellektga asoslangan yechimlar, avtomatlashtirish va amaliy servislar qurish
 
 ---
 
-### Texnologiyalar va platformalar
+### Texnologiyalar
 
 <p>
-  <img src="https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white" alt="Swift" />
-  <img src="https://img.shields.io/badge/C%23%20%2F%20.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C# .NET" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/JavaScript-1F2233?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-1F2233?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-181824?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Node.js-1F2233?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/macOS-1C1C1E?style=for-the-badge&logo=apple&logoColor=white" alt="macOS" />
-  <img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
+  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/AI%20%26%20LLMs-6366F1?style=for-the-badge&logo=openai&logoColor=white" alt="AI" />
+  <img src="https://img.shields.io/badge/Git-1F2233?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
 </p>
+
+---
+
+### Yo‘nalishlar
+
+| Yo‘nalish | Fokus |
+| :--- | :--- |
+| **Full-Stack Web** | Zamonaviy SPA/SSR ilovalar, REST/GraphQL API, real-time tizimlar |
+| **AI & Avtomatlashtirish** | AI agentlar, LLM integratsiyalari, aqlli yordamchilar va workflow’lar |
+| **Mahsulot yaratish** | G‘oyadan tayyor ishlaydigan raqamli mahsulotgacha (UI/UX + kod + deploy) |
